@@ -1,5 +1,5 @@
 import "./ArticlePortfolio.scss"
-import React, {useEffect, useState} from 'react'
+import React, {useEffect, useMemo, useState} from 'react'
 import Article from "/src/components/articles/base/Article.jsx"
 import Transitionable from "/src/components/capabilities/Transitionable.jsx"
 import {useViewport} from "/src/providers/ViewportProvider.jsx"
@@ -8,6 +8,11 @@ import AvatarView from "/src/components/generic/AvatarView.jsx"
 import {Tag, Tags} from "/src/components/generic/Tags.jsx"
 import ArticleItemPreviewMenu from "/src/components/articles/partials/ArticleItemPreviewMenu.jsx"
 import {useLanguage} from "/src/providers/LanguageProvider.jsx"
+import PortfolioSearchBar from "/src/components/articles/PortfolioSearchBar.jsx"
+import {filterItemsByQuery} from "/src/utils/portfolioSearch.js"
+
+const SEARCH_DEBOUNCE_MS = 300
+const RESULTS_REGION_ID = "article-portfolio-results"
 
 /**
  * @param {ArticleDataWrapper} dataWrapper
@@ -17,6 +22,13 @@ import {useLanguage} from "/src/providers/LanguageProvider.jsx"
  */
 function ArticlePortfolio({ dataWrapper, id }) {
     const [selectedItemCategoryId, setSelectedItemCategoryId] = useState(null)
+    const [searchQuery, setSearchQuery] = useState("")
+    const [debouncedQuery, setDebouncedQuery] = useState("")
+
+    useEffect(() => {
+        const timer = setTimeout(() => setDebouncedQuery(searchQuery), SEARCH_DEBOUNCE_MS)
+        return () => clearTimeout(timer)
+    }, [searchQuery])
 
     return (
         <Article id={dataWrapper.uniqueId}
@@ -25,8 +37,14 @@ function ArticlePortfolio({ dataWrapper, id }) {
                  className={`article-portfolio`}
                  selectedItemCategoryId={selectedItemCategoryId}
                  setSelectedItemCategoryId={setSelectedItemCategoryId}>
+            <PortfolioSearchBar value={searchQuery}
+                                onChange={setSearchQuery}
+                                resultsRegionId={RESULTS_REGION_ID}/>
             <ArticlePortfolioItems dataWrapper={dataWrapper}
-                                   selectedItemCategoryId={selectedItemCategoryId}/>
+                                   selectedItemCategoryId={selectedItemCategoryId}
+                                   debouncedQuery={debouncedQuery}
+                                   onResetSearch={() => setSearchQuery("")}
+                                   regionId={RESULTS_REGION_ID}/>
         </Article>
     )
 }
@@ -34,41 +52,79 @@ function ArticlePortfolio({ dataWrapper, id }) {
 /**
  * @param {ArticleDataWrapper} dataWrapper
  * @param {String} selectedItemCategoryId
+ * @param {String} debouncedQuery - debounced search string driving the filter
+ * @param {Function} onResetSearch
+ * @param {String} regionId
  * @return {JSX.Element}
  * @constructor
  */
-function ArticlePortfolioItems({ dataWrapper, selectedItemCategoryId }) {
+function ArticlePortfolioItems({ dataWrapper, selectedItemCategoryId, debouncedQuery, onResetSearch, regionId }) {
     const constants = useConstants()
     const language = useLanguage()
     const viewport = useViewport()
 
-    const filteredItems = dataWrapper.getOrderedItemsFilteredBy(selectedItemCategoryId)
-    const customBreakpoint = viewport.getCustomBreakpoint(constants.SWIPER_BREAKPOINTS_FOR_THREE_SLIDES)
+    const categoryFiltered = dataWrapper.getOrderedItemsFilteredBy(selectedItemCategoryId)
+    const filteredItems = useMemo(
+        () => filterItemsByQuery(categoryFiltered, debouncedQuery),
+        [categoryFiltered, debouncedQuery]
+    )
 
+    const customBreakpoint = viewport.getCustomBreakpoint(constants.SWIPER_BREAKPOINTS_FOR_THREE_SLIDES)
     const itemsPerRow = customBreakpoint?.slidesPerView || 1
     const itemsPerRowClass = `article-portfolio-items-${itemsPerRow}-per-row`
 
+    const trimmedQuery = (debouncedQuery || "").trim()
+    const showEmptyState = filteredItems.length === 0 && trimmedQuery.length > 0
+    const screenReaderStatus = trimmedQuery.length > 0
+        ? `${filteredItems.length} ${filteredItems.length === 1 ? 'project' : 'projects'} found for "${trimmedQuery}"`
+        : ''
+
+    if (showEmptyState) {
+        return (
+            <div id={regionId}
+                 className="article-portfolio-empty"
+                 role="status"
+                 aria-live="polite">
+                <div className="article-portfolio-empty-title">No matching projects</div>
+                <div>Nothing matched <strong>&ldquo;{trimmedQuery}&rdquo;</strong> in the selected category.</div>
+                <button type="button"
+                        className="article-portfolio-empty-reset"
+                        onClick={onResetSearch}>
+                    Clear search
+                </button>
+            </div>
+        )
+    }
+
     const refreshFlag = dataWrapper.categories?.length ?
-        selectedItemCategoryId + "-" + language.getSelectedLanguage()?.id :
-        language.getSelectedLanguage()?.id
+        selectedItemCategoryId + "-" + language.getSelectedLanguage()?.id + "-" + trimmedQuery :
+        language.getSelectedLanguage()?.id + "-" + trimmedQuery
 
     if(dataWrapper.categories?.length) {
         return (
-            <Transitionable id={dataWrapper.uniqueId}
-                            refreshFlag={refreshFlag}
-                            delayBetweenItems={100}
-                            animation={Transitionable.Animations.POP}
-                            className={`article-portfolio-items ${itemsPerRowClass}`}>
-                {filteredItems.map((itemWrapper, key) => (
-                    <ArticlePortfolioItem itemWrapper={itemWrapper}
-                                          key={key}/>
-                ))}
-            </Transitionable>
+            <div id={regionId} aria-live="polite" role="region" aria-label="Portfolio results">
+                <span className="visually-hidden">{screenReaderStatus}</span>
+                <Transitionable id={dataWrapper.uniqueId}
+                                refreshFlag={refreshFlag}
+                                delayBetweenItems={100}
+                                animation={Transitionable.Animations.POP}
+                                className={`article-portfolio-items ${itemsPerRowClass}`}>
+                    {filteredItems.map((itemWrapper, key) => (
+                        <ArticlePortfolioItem itemWrapper={itemWrapper}
+                                              key={key}/>
+                    ))}
+                </Transitionable>
+            </div>
         )
     }
     else {
         return (
-            <div className={`article-portfolio-items ${itemsPerRowClass} mb-3 mb-lg-2`}>
+            <div id={regionId}
+                 className={`article-portfolio-items ${itemsPerRowClass} mb-3 mb-lg-2`}
+                 aria-live="polite"
+                 role="region"
+                 aria-label="Portfolio results">
+                <span className="visually-hidden">{screenReaderStatus}</span>
                 {filteredItems.map((itemWrapper, key) => (
                     <ArticlePortfolioItem itemWrapper={itemWrapper}
                                           key={key}/>
