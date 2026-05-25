@@ -35,164 +35,152 @@
             "locales": {
                 "en": {
                     "category_all": "All",
-                    "category_apps": "Apps",
-                    "category_web": "Web",
-                    "category_utilities": "Utilities"
+                    "category_platforms": "Platforms",
+                    "category_features": "Features",
+                    "category_devops": "DevOps"
                 },
                 "es": {
                     "category_all": "Todo",
-                    "category_apps": "Apps",
-                    "category_web": "Web",
-                    "category_utilities": "Utilidades"
+                    "category_platforms": "Plataformas",
+                    "category_features": "Funciones",
+                    "category_devops": "DevOps"
                 },
                 "fr": {
                     "category_all": "Tout",
-                    "category_apps": "Apps",
-                    "category_web": "Web",
-                    "category_utilities": "Utilitaires"
+                    "category_platforms": "Plateformes",
+                    "category_features": "Fonctions",
+                    "category_devops": "DevOps"
                 },
                 "ko": {
                     "category_all": "모두",
-                    "category_apps": "앱",
-                    "category_web": "웹",
-                    "category_utilities": "유틸리티"
+                    "category_platforms": "플랫폼",
+                    "category_features": "기능",
+                    "category_devops": "데브옵스"
                 }
             },
             "settings": {
-                "categorize_by": ["category_apps", "category_web", "category_utilities"],
+                "categorize_by": ["category_platforms", "category_features", "category_devops"],
                 "order_items_by": "id",
                 "order_items_sort": "asc"
             },
             "items": [
                 {
                     "id": 1,
-                    "categoryId": "category_utilities",
-                    "img": "images/pictures/portfolio-project-logo-3.png",
+                    "categoryId": "category_platforms",
+                    "img": "images/pictures/portfolio-project-logo-1.png",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
                     "preview": {
-                        "links": [
-                            {"href": "https://github.com", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"}
-                        ],
+                        "links": [],
                         "screenshots": [],
                         "screenshotsAspectRatio": "",
                         "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "RTK — Rust Token Killer",
-                            "text": "A <b>Rust</b> CLI proxy for Claude Code that rewrites common commands (git, ls, grep, npm, etc.) to token-optimized variants, cutting <b>60–90%</b> of tokens on routine dev operations. Wired into Claude Code via a hook so it works transparently with zero overhead.",
-                            "tags": ["Rust", "CLI", "Claude Code", "Token Optimization"]
+                            "title": "Dorapita Recruitment Platform",
+                            "text": "A multi-app recruitment service built on <b>CakePHP 4.5</b> and <b>PostgreSQL</b>, consisting of a candidate-facing job search site, a company admin panel, an ops management panel, and a partner site. Backend running on <b>GCP</b> (Cloud SQL, Compute Engine, Cloud Logging) with <b>Redis</b> for hot paths.",
+                            "tags": ["CakePHP 4.5", "PHP 8.1", "PostgreSQL", "Redis", "GCP"]
                         }
                     }
                 },
                 {
                     "id": 2,
-                    "categoryId": "category_utilities",
-                    "img": "images/pictures/portfolio-project-logo-7.png",
+                    "categoryId": "category_platforms",
+                    "img": "images/pictures/portfolio-project-logo-2.png",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
                     "preview": {
-                        "links": [
-                            {"href": "https://github.com", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"}
-                        ],
+                        "links": [],
                         "screenshots": [],
                         "screenshotsAspectRatio": "",
                         "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "Claude Code Plugin Sandbox",
-                            "text": "A personal lab for trying out <b>Claude Code plugins</b> and authoring slash commands, hooks, and subagents. Tracks what works, what burns tokens, and what actually changes day-to-day productivity.",
-                            "tags": ["Claude Code", "Plugins", "Slash Commands", "Hooks"]
+                            "title": "Bizcomm Job Search Platform",
+                            "text": "A Japanese job posting and search platform built on <b>Laravel 10.x</b> with a <b>Vue 3 / Nuxt 3</b> frontend. Reworked simple keyword search into a multi-criteria experience (location, job type, salary, employment type) with proper <b>SEO</b> and <b>SSR</b> handling.",
+                            "tags": ["Laravel 10.x", "Vue 3", "Nuxt 3", "MySQL", "Docker"]
                         }
                     }
                 },
                 {
                     "id": 3,
-                    "categoryId": "category_apps",
-                    "img": "images/pictures/portfolio-project-logo-6.png",
+                    "categoryId": "category_features",
+                    "img": "images/pictures/portfolio-project-logo-3.png",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
                     "preview": {
-                        "links": [
-                            {"href": "https://github.com", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"}
-                        ],
+                        "links": [],
                         "screenshots": [],
                         "screenshotsAspectRatio": "",
                         "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "Agent SDK Routine Runner",
-                            "text": "A <b>TypeScript</b> service built on the <b>Claude Agent SDK</b> that runs scheduled remote agents (lint sweeps, PR triage, doc updates) on a cron schedule, with per-run telemetry.",
-                            "tags": ["TypeScript", "Claude Agent SDK", "Automation", "Cron"]
+                            "title": "Multi-step Apply & Profile Flow",
+                            "text": "Designed and built a multi-step candidate apply and profile flow in Dorapita using the <b>State Pattern</b> with transactional validation between steps. Keeps draft state recoverable on failure and makes each step independently testable.",
+                            "tags": ["CakePHP", "State Pattern", "Transactional", "PHPUnit"]
                         }
                     }
                 },
                 {
                     "id": 4,
-                    "categoryId": "category_apps",
-                    "img": "images/pictures/portfolio-project-logo-1.png",
+                    "categoryId": "category_features",
+                    "img": "images/pictures/portfolio-project-logo-5.png",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
                     "preview": {
-                        "links": [
-                            {"href": "https://github.com", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"}
-                        ],
+                        "links": [],
                         "screenshots": [],
                         "screenshotsAspectRatio": "",
                         "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "Prompt Cache Cookbook",
-                            "text": "A collection of <b>Python</b> recipes showing how to layer <b>prompt caching</b> across system prompts, tool defs, and message history to keep cache hit rate above 80% on real workloads.",
-                            "tags": ["Python", "Anthropic SDK", "Prompt Caching", "Cookbook"]
+                            "title": "OAuth2 Social Login (Email / LINE / Google)",
+                            "text": "Implemented unified OAuth2 social login for Dorapita across <b>Email</b>, <b>LINE</b>, and <b>Google</b> providers, structured around the <b>Factory Pattern</b> and a service layer so each provider plugs in without touching call sites.",
+                            "tags": ["OAuth2", "Factory Pattern", "LINE API", "Service Layer"]
                         }
                     }
                 },
                 {
                     "id": 5,
-                    "categoryId": "category_web",
-                    "img": "images/pictures/portfolio-project-logo-2.png",
+                    "categoryId": "category_features",
+                    "img": "images/pictures/portfolio-project-logo-6.png",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
                     "preview": {
-                        "links": [
-                            {"href": "https://github.com", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"}
-                        ],
+                        "links": [],
                         "screenshots": [],
                         "screenshotsAspectRatio": "",
                         "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "Portfolio + Live Search",
-                            "text": "This very portfolio: a <b>React + Vite</b> site personalized from a template, extended with a debounced <b>live search</b> over the Portfolio section and covered by <b>Vitest</b> unit tests. Built as part of a Claude Code course exercise.",
-                            "tags": ["React", "Vite", "Vitest", "Accessibility"]
+                            "title": "Job Recommendation Engine",
+                            "text": "Built a recommendation system on top of Dorapita's job search using the <b>Strategy</b> and <b>Chain of Responsibility</b> patterns. Also hardened mobile search with type safety and <b>XSS prevention</b> across the input surface.",
+                            "tags": ["Strategy Pattern", "Chain of Responsibility", "Search", "XSS Hardening"]
                         }
                     }
                 },
                 {
                     "id": 6,
-                    "categoryId": "category_web",
-                    "img": "images/pictures/portfolio-project-logo-5.png",
+                    "categoryId": "category_devops",
+                    "img": "images/pictures/portfolio-project-logo-7.png",
                     "faIcon": "",
                     "faIconColors": {"bg": "", "fill": ""},
                     "preview": {
-                        "links": [
-                            {"href": "https://github.com", "tooltipString": "see_on_github", "faIcon": "fa-brands fa-github"}
-                        ],
+                        "links": [],
                         "screenshots": [],
                         "screenshotsAspectRatio": "",
                         "youtubeVideo": ""
                     },
                     "locales": {
                         "en": {
-                            "title": "Token Gain Dashboard",
-                            "text": "A small <b>Next.js</b> dashboard that visualizes <code>rtk gain</code> output across sessions — token savings, command frequency, and missed optimization opportunities over time.",
-                            "tags": ["Next.js", "Charts", "Analytics", "Observability"]
+                            "title": "CI/CD Pipeline (GitHub Actions + Jenkins)",
+                            "text": "Set up the CI/CD pipeline for Dorapita with <b>GitHub Actions</b> and <b>Jenkins</b>, gating merges on <b>PHPUnit</b>, <b>phpcs</b>, and <b>phpstan</b>. Containerized with <b>Docker</b> for parity between local and GCP environments.",
+                            "tags": ["GitHub Actions", "Jenkins", "Docker", "PHPStan", "PHPUnit"]
                         }
                     }
                 }

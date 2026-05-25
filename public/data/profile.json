@@ -12,43 +12,43 @@
         "en": {
             "localized_name": "Lan LH",
             "localized_name_stylized": " [[Lan {{LH}}]]",
-            "status_message_available_for_freelance": "Available for AI engineering work",
+            "status_message_available_for_freelance": "Open to backend / PHP opportunities",
             "roles": [
-                "AI Engineer",
-                "Claude Code Builder",
+                "PHP Developer",
+                "Backend Engineer",
                 "Full-Stack Developer",
-                "Developer Tooling Enthusiast"
+                "Software Engineer"
             ],
             "name_pronunciation_ipa": "",
             "name_pronunciation_audio_url": ""
         },
         "es": {
-            "status_message_available_for_freelance": "Disponible para trabajo de ingeniería de IA",
+            "status_message_available_for_freelance": "Abierto a oportunidades de backend / PHP",
             "roles": [
-                "Ingeniero de IA",
-                "Desarrollador con Claude Code",
+                "Desarrollador PHP",
+                "Ingeniero Backend",
                 "Desarrollador Full-Stack",
-                "Entusiasta del Tooling para Devs"
+                "Ingeniero de Software"
             ]
         },
         "fr": {
-            "status_message_available_for_freelance": "Disponible pour des missions d'IA",
+            "status_message_available_for_freelance": "Ouvert aux opportunités backend / PHP",
             "roles": [
-                "Ingénieur IA",
-                "Développeur Claude Code",
+                "Développeur PHP",
+                "Ingénieur Backend",
                 "Développeur Full-Stack",
-                "Passionné d'Outils Dev"
+                "Ingénieur Logiciel"
             ]
         },
         "ko": {
             "localized_name": "Lan LH",
             "localized_name_stylized": " [[Lan {{LH}}]]",
-            "status_message_available_for_freelance": "AI 엔지니어링 일감 가능",
+            "status_message_available_for_freelance": "백엔드 / PHP 기회를 환영합니다",
             "roles": [
-                "AI 엔지니어",
-                "Claude Code 빌더",
+                "PHP 개발자",
+                "백엔드 엔지니어",
                 "풀스택 개발자",
-                "개발자 툴링 애호가"
+                "소프트웨어 엔지니어"
             ],
             "name_pronunciation_ipa": "",
             "name_pronunciation_audio_url": ""

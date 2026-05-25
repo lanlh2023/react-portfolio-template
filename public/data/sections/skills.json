@@ -41,56 +41,56 @@
                 {
                     "id": 1,
                     "img": "",
-                    "faIcon": "fa-solid fa-terminal",
+                    "faIcon": "fa-solid fa-server",
                     "faIconColors": {"bg": "", "fill": ""},
                     "date": {"year": null, "month": null},
                     "link": {"href": "", "tooltipString": ""},
                     "locales": {
                         "en": {
-                            "title": "{{Claude Code}} workflows",
-                            "text": "Designing slash commands, hooks, and subagent pipelines that make Claude Code feel like a teammate."
+                            "title": "{{PHP}} backend development",
+                            "text": "Building scalable services with CakePHP 4.x and Laravel 10.x — multi-step apply flows, OAuth2 social login, and recommendation engines on production traffic."
                         }
                     }
                 },
                 {
                     "id": 2,
                     "img": "",
-                    "faIcon": "fa-solid fa-gauge-high",
+                    "faIcon": "fa-solid fa-database",
                     "faIconColors": {"bg": "", "fill": ""},
                     "date": {"year": null, "month": null},
                     "link": {"href": "", "tooltipString": ""},
                     "locales": {
                         "en": {
-                            "title": "{{Token}} optimization",
-                            "text": "Cutting LLM bills with prompt caching, command proxying, and sane defaults — without losing capability."
+                            "title": "{{Database}} design & query optimization",
+                            "text": "Modeling and tuning PostgreSQL & MySQL schemas, indexes, and queries for search-heavy recruitment workloads."
                         }
                     }
                 },
                 {
                     "id": 3,
                     "img": "",
-                    "faIcon": "fa-solid fa-plug",
+                    "faIcon": "fa-solid fa-shapes",
                     "faIconColors": {"bg": "", "fill": ""},
                     "date": {"year": null, "month": null},
                     "link": {"href": "", "tooltipString": ""},
                     "locales": {
                         "en": {
-                            "title": "{{Agent SDK}} integration",
-                            "text": "Wiring up Claude Agent SDK tools, MCP servers, and external APIs for autonomous workflows."
+                            "title": "{{Design}} patterns in practice",
+                            "text": "Applying State, Factory, Strategy, Chain of Responsibility and Service Layer patterns to keep business logic testable and refactor-friendly."
                         }
                     }
                 },
                 {
                     "id": 4,
                     "img": "",
-                    "faIcon": "fa-solid fa-screwdriver-wrench",
+                    "faIcon": "fa-solid fa-tower-broadcast",
                     "faIconColors": {"bg": "", "fill": ""},
                     "date": {"year": null, "month": null},
                     "link": {"href": "", "tooltipString": ""},
                     "locales": {
                         "en": {
-                            "title": "Developer {{tooling}}",
-                            "text": "Building CLIs, proxies, and observability layers that engineers actually want to keep on."
+                            "title": "{{CI/CD}} & cloud delivery",
+                            "text": "Pipelines with GitHub Actions and Jenkins (phpunit, phpcs, phpstan), deploying to GCP with Docker and Cloud SQL."
                         }
                     }
                 }
@@ -116,89 +116,89 @@
                 {
                     "id": 1,
                     "img": "",
-                    "faIcon": "fa-brands fa-python",
-                    "faIconColors": {"bg": "", "fill": "#3776AB"},
-                    "date": {"year": 2019, "month": 1},
-                    "percentage": 92,
+                    "faIcon": "fa-brands fa-php",
+                    "faIconColors": {"bg": "", "fill": "#777BB4"},
+                    "date": {"year": 2022, "month": 1},
+                    "percentage": 90,
                     "locales": {
-                        "en": {"title": "Python", "text": "Daily driver for AI tooling, data pipelines, and Claude API integrations.", "level": ""}
+                        "en": {"title": "PHP", "text": "Daily driver. PHP 7.4 & 8.1 across CakePHP and Laravel codebases.", "level": ""}
                     }
                 },
                 {
                     "id": 2,
                     "img": "",
-                    "faIcon": "fa-brands fa-js",
-                    "faIconColors": {"bg": "", "fill": "#3178C6"},
-                    "date": {"year": 2020, "month": 6},
-                    "percentage": 88,
+                    "faIcon": "fa-solid fa-mug-hot",
+                    "faIconColors": {"bg": "", "fill": "#D33A2C"},
+                    "date": {"year": 2023, "month": 10},
+                    "percentage": 85,
                     "locales": {
-                        "en": {"title": "TypeScript", "text": "End-to-end typed apps and Claude Agent SDK projects.", "level": ""}
+                        "en": {"title": "CakePHP", "text": "Built the candidate, company, ops and partner apps of Dorapita on CakePHP 4.5.", "level": ""}
                     }
                 },
                 {
                     "id": 3,
                     "img": "",
-                    "faIcon": "fa-brands fa-react",
-                    "faIconColors": {"bg": "", "fill": "#61DAFB"},
-                    "date": {"year": 2020, "month": 10},
+                    "faIcon": "fa-brands fa-laravel",
+                    "faIconColors": {"bg": "", "fill": "#FF2D20"},
+                    "date": {"year": 2023, "month": 1},
                     "percentage": 80,
                     "locales": {
-                        "en": {"title": "React", "text": "Component-driven UIs with Vite, hooks, and accessibility in mind.", "level": ""}
+                        "en": {"title": "Laravel", "text": "Job search platform on Laravel 10.x with SEO-friendly SSR.", "level": ""}
                     }
                 },
                 {
                     "id": 4,
                     "img": "",
-                    "faIcon": "fa-solid fa-robot",
-                    "faIconColors": {"bg": "", "fill": "#D97757"},
-                    "date": {"year": 2024, "month": 3},
-                    "percentage": 90,
+                    "faIcon": "fa-solid fa-elephant",
+                    "faIconColors": {"bg": "", "fill": "#336791"},
+                    "date": {"year": 2023, "month": 10},
+                    "percentage": 80,
                     "locales": {
-                        "en": {"title": "Claude API", "text": "Tool use, prompt caching, batch, and managed agents on the Anthropic API.", "level": ""}
+                        "en": {"title": "PostgreSQL", "text": "Schema design, indexing, and query tuning for recruitment search workloads.", "level": ""}
                     }
                 },
                 {
                     "id": 5,
                     "img": "",
-                    "faIcon": "fa-brands fa-node-js",
-                    "faIconColors": {"bg": "", "fill": "#339933"},
-                    "date": {"year": 2021, "month": 2},
+                    "faIcon": "fa-solid fa-database",
+                    "faIconColors": {"bg": "", "fill": "#00758F"},
+                    "date": {"year": 2022, "month": 1},
                     "percentage": 78,
                     "locales": {
-                        "en": {"title": "Node.js", "text": "APIs, CLIs, and Vite-based frontends shipped to production.", "level": ""}
+                        "en": {"title": "MySQL", "text": "Production data layer for the Bizcomm job site.", "level": ""}
                     }
                 },
                 {
                     "id": 6,
                     "img": "",
-                    "faIcon": "fa-brands fa-rust",
-                    "faIconColors": {"bg": "", "fill": "#DEA584"},
-                    "date": {"year": 2024, "month": 9},
-                    "percentage": 60,
+                    "faIcon": "fa-brands fa-vuejs",
+                    "faIconColors": {"bg": "", "fill": "#42B883"},
+                    "date": {"year": 2023, "month": 1},
+                    "percentage": 70,
                     "locales": {
-                        "en": {"title": "Rust", "text": "Tooling work — building RTK, a token-killing proxy for Claude Code workflows.", "level": ""}
+                        "en": {"title": "Vue / Nuxt", "text": "Vue 3 + Nuxt 3 for SSR-rendered search pages with TypeScript.", "level": ""}
                     }
                 },
                 {
                     "id": 7,
                     "img": "",
-                    "faIcon": "fa-solid fa-vial",
-                    "faIconColors": {"bg": "", "fill": "#6E9F18"},
-                    "date": {"year": 2023, "month": 4},
+                    "faIcon": "fa-brands fa-docker",
+                    "faIconColors": {"bg": "", "fill": "#2496ED"},
+                    "date": {"year": 2022, "month": 6},
                     "percentage": 75,
                     "locales": {
-                        "en": {"title": "Vitest / RTL", "text": "Fast feedback loops with Vitest + React Testing Library for UI logic.", "level": ""}
+                        "en": {"title": "Docker", "text": "Local dev parity and image-based deploys to GCP environments.", "level": ""}
                     }
                 },
                 {
                     "id": 8,
                     "img": "",
-                    "faIcon": "fa-brands fa-git-alt",
-                    "faIconColors": {"bg": "", "fill": "#F05032"},
-                    "date": {"year": 2018, "month": 8},
-                    "percentage": 90,
+                    "faIcon": "fa-brands fa-google",
+                    "faIconColors": {"bg": "", "fill": "#4285F4"},
+                    "date": {"year": 2023, "month": 10},
+                    "percentage": 72,
                     "locales": {
-                        "en": {"title": "Git & GitHub", "text": "Trunk-based flows, code review, automation via gh CLI and Actions.", "level": ""}
+                        "en": {"title": "GCP", "text": "Cloud SQL, Compute Engine, Cloud Logging and Monitoring for Dorapita.", "level": ""}
                     }
                 }
             ]

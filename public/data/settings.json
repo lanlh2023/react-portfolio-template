@@ -8,8 +8,8 @@
 
     "preloaderSettings": {
         "enabled": true,
-        "title": "React <strong>Portfolio</strong>",
-        "subtitle": "by Ryan Balieiro",
+        "title": "<strong>lanlee</strong> Portfolio",
+        "subtitle": "by Lan LH",
         "logoOffset": {
             "right": 14,
             "top": 2,
@@ -95,17 +95,10 @@
                 "listStyle": "bulleted"
             },
             {
-                "description": "Clone it and customize it for your own portfolio:",
-                "list": [
-                    "https://github.com/ryanbalieiro/react-portfolio-template"
-                ],
-                "listStyle": "none"
-            },
-            {
                 "description": "Developer Info:",
                 "list": [
-                    "GitHub: https://github.com/ryanbalieiro",
-                    "Website: https://ryanbalieiro.com"
+                    "GitHub: https://github.com/lhl1406",
+                    "Email: tdz11456@gmail.com"
                 ],
                 "listStyle": "bulleted"
             }
