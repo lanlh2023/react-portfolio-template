@@ -1,5 +1,5 @@
 {
-    "name": "Mark Choi",
+    "name": "Lan LH",
 
     "profilePictureUrl": "images/pictures/profile-picture.jpg",
     "resumePdfUrl": "",
@@ -10,48 +10,48 @@
 
     "locales": {
         "en": {
-            "localized_name": "Mark Choi",
-            "localized_name_stylized": " [[Mark {{Choi}}]]",
-            "status_message_available_for_freelance": "Available for freelance!",
+            "localized_name": "Lan LH",
+            "localized_name_stylized": " [[Lan {{LH}}]]",
+            "status_message_available_for_freelance": "Available for AI engineering work",
             "roles": [
-                "Backend Developer",
-                "Frontend Developer",
-                "DevOps Engineer",
-                "UX Designer"
+                "AI Engineer",
+                "Claude Code Builder",
+                "Full-Stack Developer",
+                "Developer Tooling Enthusiast"
             ],
-            "name_pronunciation_ipa": "/mark chwe/",
-            "name_pronunciation_audio_url": "audio/english-name-pronunciation.mp3"
+            "name_pronunciation_ipa": "",
+            "name_pronunciation_audio_url": ""
         },
         "es": {
-            "status_message_available_for_freelance": "¡Disponible para freelance!",
+            "status_message_available_for_freelance": "Disponible para trabajo de ingeniería de IA",
             "roles": [
-                "Desarrollador Backend",
-                "Desarrollador Frontend",
-                "Ingeniero DevOps",
-                "Diseñador UX"
+                "Ingeniero de IA",
+                "Desarrollador con Claude Code",
+                "Desarrollador Full-Stack",
+                "Entusiasta del Tooling para Devs"
             ]
         },
         "fr": {
-            "status_message_available_for_freelance": "Disponible pour freelance !",
+            "status_message_available_for_freelance": "Disponible pour des missions d'IA",
             "roles": [
-                "Développeur Backend",
-                "Développeur Frontend",
-                "Ingénieur DevOps",
-                "Designer UX"
+                "Ingénieur IA",
+                "Développeur Claude Code",
+                "Développeur Full-Stack",
+                "Passionné d'Outils Dev"
             ]
         },
         "ko": {
-            "localized_name": "최민석",
-            "localized_name_stylized": "{{최}}민석",
-            "status_message_available_for_freelance": "프리랜스 가능합니다!",
+            "localized_name": "Lan LH",
+            "localized_name_stylized": " [[Lan {{LH}}]]",
+            "status_message_available_for_freelance": "AI 엔지니어링 일감 가능",
             "roles": [
-                "백엔드 개발자",
-                "프론트엔드 개발자",
-                "데브옵스 엔지니어",
-                "UX 디자이너"
+                "AI 엔지니어",
+                "Claude Code 빌더",
+                "풀스택 개발자",
+                "개발자 툴링 애호가"
             ],
-            "name_pronunciation_ipa": "/chwe min-seok/",
-            "name_pronunciation_audio_url": "audio/korean-name-pronunciation.mp3"
+            "name_pronunciation_ipa": "",
+            "name_pronunciation_audio_url": ""
         }
     }
 }
